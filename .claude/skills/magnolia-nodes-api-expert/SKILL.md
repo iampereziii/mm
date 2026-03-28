@@ -1,5 +1,5 @@
 ---
-name: magnolia-website-nodes
+name: magnolia-nodes-api-expert
 description: Expert knowledge for inspecting and debugging Magnolia CMS website workspace nodes using the Nodes API. Use when analyzing Magnolia page structures, areas, components, or when interacting with the Magnolia Nodes REST API.
 user-invocable: false
 ---
