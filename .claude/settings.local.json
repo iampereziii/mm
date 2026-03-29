@@ -4,7 +4,8 @@
       "Bash(npm install:*)",
       "Bash(npx tsc:*)",
       "Bash(node -e \":*)",
-      "Bash(npm run build)"
+      "Bash(npm run build)",
+      "Bash(find . -not -path ./.git/* -not -path ./node_modules/*)"
     ]
   }
 }

@@ -16,7 +16,9 @@ function getTargetConfig(): { baseUrl: string; auth: string; instancePath: strin
 
 export async function targetApiFetch<T>(path: string, method: string, body?: unknown): Promise<T> {
   const { baseUrl, auth, instancePath } = getTargetConfig();
-  const url = new URL(`${baseUrl}/${instancePath}/.rest-v2${path}`);
+  const _base = baseUrl.replace(/\/+$/, "");
+  const _instancePath = instancePath.replace(/^\/+|\/+$/g, "");
+  const url = new URL(`${_base}${_instancePath ? `/${_instancePath}` : ""}/.rest-v2${path}`);
 
   console.error(`--> ${method} ${url}`);
 

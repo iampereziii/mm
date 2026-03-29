@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "agentsmd-claudemd-generator": {
+      "source": "mounirdhahri/skills",
+      "sourceType": "github",
+      "computedHash": "de3489c41c2fdbfb840a2496c9b65bee22740af5db2122cf515dcf7084214d77"
+    }
+  }
+}
